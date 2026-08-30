@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade oficial do jogo Hammer Clicker, desenvolvido pela ChulaDev.">
+  <title>Política de Privacidade — Hammer Clicker</title>
+  <style>
+    :root {
+      --ink: #10233b;
+      --muted: #53657a;
+      --line: #dce7ef;
+      --paper: #ffffff;
+      --soft: #f4f9fc;
+      --cyan: #05a9c7;
+      --cyan-dark: #067d98;
+      --gold: #f3b23c;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--soft);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--cyan-dark);
+      text-underline-offset: 3px;
+    }
+
+    .shell {
+      width: min(960px, calc(100% - 28px));
+      margin-inline: auto;
+    }
+
+    header {
+      position: relative;
+      overflow: hidden;
+      padding: 44px 0 52px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(243, 178, 60, .35), transparent 25%),
+        linear-gradient(135deg, #073854 0%, #056f8c 56%, #08a9c4 100%);
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 36px;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border: 2px solid rgba(255,255,255,.62);
+      border-radius: 13px;
+      color: #17324d;
+      background: var(--gold);
+      font-weight: 900;
+      box-shadow: 0 8px 22px rgba(6, 38, 55, .24);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #c6f3fa;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.35rem, 8vw, 4.6rem);
+      line-height: 1.04;
+      letter-spacing: -.05em;
+    }
+
+    .summary {
+      max-width: 650px;
+      margin: 20px 0 24px;
+      color: #e4f8fb;
+      font-size: 1.08rem;
+    }
+
+    .date {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 13px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px;
+      background: rgba(3,39,57,.28);
+      font-size: .82rem;
+    }
+
+    article {
+      margin-block: 28px 58px;
+      padding: clamp(24px, 5vw, 52px);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--paper);
+      box-shadow: 0 20px 50px rgba(20,60,83,.08);
+    }
+
+    section {
+      padding-block: 30px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:first-child { padding-top: 0; }
+
+    h2 {
+      margin: 0 0 16px;
+      color: #102d45;
+      font-size: clamp(1.3rem, 3vw, 1.7rem);
+      line-height: 1.25;
+      letter-spacing: -.025em;
+    }
+
+    h2 span {
+      margin-right: 8px;
+      color: var(--cyan);
+      font-size: .68em;
+    }
+
+    h3 {
+      margin: 22px 0 6px;
+      color: #25465f;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    strong { color: #233f55; }
+
+    code {
+      display: inline-block;
+      margin-left: 5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #075f75;
+      background: #eaf7fa;
+      overflow-wrap: anywhere;
+    }
+
+    ul {
+      margin: 5px 0 20px;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li { margin-block: 7px; }
+    li::marker { color: var(--cyan); }
+
+    .links {
+      display: grid;
+      gap: 7px;
+      margin-top: 22px;
+      padding: 19px;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 14px 14px 0;
+      background: #f7fafc;
+    }
+
+    .links p {
+      margin-bottom: 1px;
+      color: #314a61;
+      font-weight: 700;
+    }
+
+    .links a {
+      width: fit-content;
+      font-weight: 700;
+    }
+
+    .contact {
+      margin-top: 30px;
+      padding: 26px;
+      border: 0;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #0e334c, #075f75);
+    }
+
+    .contact h2,
+    .contact strong { color: #fff; }
+    .contact p { color: #d9f0f5; }
+
+    .contact a {
+      color: #ffd06d;
+      font-size: 1.05rem;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 22px;
+      color: #8592a0;
+      font-size: .78rem;
+    }
+
+    footer p { margin: 0; color: inherit; }
+
+    @media (max-width: 600px) {
+      header { padding: 28px 0 40px; }
+      .brand { margin-bottom: 28px; }
+      article { margin-top: 15px; border-radius: 18px; }
+      footer { display: grid; gap: 3px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">HC</span>
+        <span>Hammer Clicker</span>
+      </div>
+      <p class="eyebrow">Documento oficial do aplicativo</p>
+      <h1>Política de Privacidade</h1>
+      <p class="summary">
+        Esta página explica de forma clara como as informações são tratadas
+        ao utilizar o jogo Hammer Clicker.
+      </p>
+      <div class="date">
+        <span>Em vigor desde</span>
+        <strong>30 de agosto de 2026</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <article>
+      <section>
+        <p>
+          A <strong>ChulaDev</strong> desenvolveu o jogo móvel
+          <strong>Hammer Clicker</strong>, identificado pelo pacote
+          <code>com.chuladev.hammerclicker</code>. Esta Política de Privacidade
+          descreve quais informações podem ser tratadas, por que isso acontece
+          e quais opções estão disponíveis ao usuário.
+        </p>
+        <p>
+          Ao instalar ou utilizar o Hammer Clicker, você reconhece as práticas
+          descritas nesta política.
+        </p>
+      </section>
+
+      <section>
+        <h2><span>01</span> Dados tratados pelo jogo</h2>
+        <h3>Informações fornecidas diretamente</h3>
+        <p>
+          O Hammer Clicker não exige criação de conta ou login e não solicita
+          diretamente nome, endereço, número de telefone, senha ou dados de
+          pagamento.
+        </p>
+
+        <h3>Progresso salvo no aparelho</h3>
+        <p>
+          Informações necessárias para manter o progresso do jogo, como moedas,
+          níveis, equipamentos desbloqueados, melhorias e preferências, podem ser
+          armazenadas localmente no dispositivo. Esses dados locais não são
+          enviados diretamente à ChulaDev.
+        </p>
+        <p>
+          O usuário pode apagar esses dados limpando o armazenamento do
+          aplicativo nas configurações do Android ou desinstalando o jogo. Essas
+          ações podem remover permanentemente o progresso salvo.
+        </p>
+      </section>
+
+      <section>
+        <h2><span>02</span> Anúncios e Google AdMob</h2>
+        <p>
+          O Hammer Clicker exibe anúncios em banner e oferece anúncios premiados
+          opcionais. Ao assistir voluntariamente a um anúncio premiado, o jogador
+          pode receber uma recompensa indicada dentro do próprio jogo.
+        </p>
+        <p>
+          Os anúncios são fornecidos pelo <strong>Google AdMob</strong>, um
+          serviço da Google LLC. Por meio do Google Mobile Ads SDK, o Google pode
+          processar informações como identificadores do dispositivo ou da
+          instância do SDK, endereço IP, características do aparelho e do
+          aplicativo, interações com anúncios, informações de diagnóstico e uma
+          localização aproximada inferida. O tratamento efetivo depende das
+          configurações do aparelho, da região, das escolhas de privacidade e
+          dos serviços disponíveis.
+        </p>
+        <p>
+          Essas informações podem ser usadas para entregar e medir anúncios,
+          limitar repetições, detectar fraude e abuso, proteger o serviço, gerar
+          relatórios e, quando permitido, personalizar publicidade.
+        </p>
+        <div class="links">
+          <p>Saiba como o Google trata informações:</p>
+          <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noreferrer">
+            Política de Privacidade do Google
+          </a>
+          <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noreferrer">
+            Como o Google usa informações de apps parceiros
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2><span>03</span> Compartilhamento de informações</h2>
+        <p>
+          A ChulaDev não vende informações pessoais. Informações podem ser
+          processadas pelo Google AdMob para publicidade, medição, segurança e
+          prevenção de fraude. O Google trata esses dados conforme suas próprias
+          políticas e atua como fornecedor independente desses serviços.
+        </p>
+        <p>
+          Informações também poderão ser divulgadas quando necessário para
+          cumprir uma obrigação legal, ordem válida de uma autoridade ou para
+          proteger direitos, segurança e integridade do aplicativo e de seus
+          usuários.
+        </p>
+      </section>
+
+      <section>
+        <h2><span>04</span> Retenção e segurança</h2>
+        <p>
+          O progresso local permanece no dispositivo até que seja apagado pelo
+          usuário, removido pelo sistema ou excluído com a desinstalação. Os
+          períodos de retenção aplicados pelo Google são determinados pelas
+          políticas e configurações dos serviços do Google.
+        </p>
+        <p>
+          São adotadas medidas razoáveis para reduzir riscos de acesso, alteração
+          ou divulgação indevida. Entretanto, nenhum método de armazenamento ou
+          transmissão eletrônica oferece segurança absoluta.
+        </p>
+      </section>
+
+      <section>
+        <h2><span>05</span> Suas escolhas e controles</h2>
+        <p>Você pode:</p>
+        <ul>
+          <li>não assistir aos anúncios premiados opcionais;</li>
+          <li>alterar as configurações de privacidade e anúncios do Android;</li>
+          <li>gerenciar a personalização de anúncios na Central de anúncios do Google;</li>
+          <li>apagar o progresso limpando os dados do aplicativo ou desinstalando-o;</li>
+          <li>entrar em contato com a ChulaDev para dúvidas relacionadas à privacidade.</li>
+        </ul>
+        <a href="https://myadcenter.google.com/" target="_blank" rel="noreferrer">
+          Central de anúncios do Google
+        </a>
+      </section>
+
+      <section>
+        <h2><span>06</span> Crianças e adolescentes</h2>
+        <p>
+          O Hammer Clicker é destinado a usuários com <strong>13 anos ou
+          mais</strong> e não é direcionado a crianças menores de 13 anos. A
+          ChulaDev não solicita conscientemente informações pessoais de crianças
+          menores de 13 anos. Caso um responsável acredite que uma criança
+          forneceu informações diretamente à ChulaDev, poderá usar o contato
+          abaixo para solicitar análise e providências adequadas.
+        </p>
+      </section>
+
+      <section>
+        <h2><span>07</span> Alterações nesta política</h2>
+        <p>
+          Esta política poderá ser atualizada para refletir mudanças no jogo, nos
+          serviços utilizados ou em requisitos legais. A versão atualizada será
+          publicada nesta mesma página, acompanhada de uma nova data de vigência.
+          Recomendamos consultar esta página periodicamente.
+        </p>
+      </section>
+
+      <section class="contact">
+        <h2>Contato</h2>
+        <p>
+          Para perguntas, solicitações ou dúvidas sobre esta Política de
+          Privacidade, entre em contato com a <strong>ChulaDev</strong>:
+        </p>
+        <a href="mailto:chuladev01@gmail.com">chuladev01@gmail.com</a>
+      </section>
+
+      <footer>
+        <p>Última atualização: 30 de agosto de 2026.</p>
+        <p>Hammer Clicker · ChulaDev</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
